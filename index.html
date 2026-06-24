@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OceanTech Systems</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a1628;
+            color: #beb6b6;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #ffffff;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #0a23ff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005f99;
+        }
+    </style>
+
+    
+    
+</head>
+<body>
+
+    <h1> OceanTech Systems</h1>
+    <ul>
+        <li>Sede: Santos-SP</li>
+        <li>Frota: 47 Navios </li>
+        <li>Fundação: 2001</li>
+    </ul>
+    <button id ="btnContato">Contato</button>
+
+    <h2>Nossa Frota</h2>
+    <ul>
+        <li>NV Atlântico Sul — Em operação</li>
+        <li>NV Rio Negro — Em manutenção</li>
+        <li>NV Santos Mar — Em operação</li>
+        <!-- Adicione mais navios conforme necessário -->
+    </ul>
+    <div id="contato" style="display: none;">
+    <p>Email: contato@oceantech.com</p>
+    <p>Telefone:(13) 3000-0000</p></div>
+
+            <script>
+        const botao = document.getElementById("btnContato");
+        const contato = document.getElementById("contato") ;
+
+        botao.addEventListener("click", function() {
+         if (contato.style.display === "none") {
+            contato.style.display = "block";
+         } else {
+            contato.style.display ="none";
+         }
+    
+
+        });   
+    </script>
+
+
+
+
+
+</body>
+</html>
